@@ -1,6 +1,7 @@
 {
   "name": "pi-annotations",
   "version": "0.1.0",
+  "type": "module",
   "description": "Attach notes to quoted transcript text in Pi.",
   "keywords": [
     "pi-package",
