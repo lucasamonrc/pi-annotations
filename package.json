@@ -1,0 +1,28 @@
+{
+  "name": "pi-annotations",
+  "version": "0.1.0",
+  "description": "Attach notes to quoted transcript text in Pi.",
+  "keywords": [
+    "pi-package",
+    "annotations"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucasamonrc/pi-annotations.git"
+  },
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  }
+}
